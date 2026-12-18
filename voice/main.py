@@ -20,8 +20,8 @@ except ImportError:
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
 logger = logging.getLogger(__name__)
 
-WAKE_WORD_MODEL = Path(__file__).parent.parent / "model" / "wakeword.onnx"
-WAKE_WORD_THRESHOLD = 0.3
+WAKE_WORD_MODEL = Path(__file__).parent.parent / "model" / "germiona.onnx"
+WAKE_WORD_THRESHOLD = 0.7
 CONSECUTIVE_DETECTIONS = 2
 STT_MODEL = "vosk-model-small-ru-0.22"
 MAX_SPEECH_DURATION = 10.0
